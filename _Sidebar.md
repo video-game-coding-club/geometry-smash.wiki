@@ -1,3 +1,4 @@
 ## Sections
 
-1. `Git` commands
+1. [Home](home)
+1. [`Git` commands](git_commands)
