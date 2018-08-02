@@ -27,7 +27,7 @@ git config --local user.email your@email
 In order to got code changes back to GitHub we will work through "pull requests" [[1]](https://help.github.com/articles/about-pull-requests/). Before you start changing code you need to create a new branch:
 
 ~~~
-git branch feature_x origin/master
+git branch --set-upstream-to origin feature_x origin/master
 ~~~
 
 Please choose a unique name for the branch. So instead of calling it `feature_x` you could call it `issue_22` (if there is also an issue #22 for it) or `experiment-nick`.
