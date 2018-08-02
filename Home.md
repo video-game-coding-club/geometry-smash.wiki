@@ -46,4 +46,5 @@ In order to update your repository from GitHub, run the following command:
 
 ~~~
 git remote update --prune
+git rebase origin/master master
 ~~~
