@@ -2,6 +2,14 @@
 
 You can find some helpful [`git` commands](git-commands) in the section of this wiki.
 
+## Preparing your codeanywhere system
+
+The default editor in the codeanywhere machine is [vim](https://www.vim.org/) which has a somewhat unusual user interface. An easier to use alternative is [nano](https://www.nano-editor.org/) which you will have to install with:
+
+~~~
+sudo apt-get install nano
+~~~
+
 ## Configuring git
 
 Please configure `git` by running
@@ -12,6 +20,7 @@ git config --local pull.rebase preserve
 git config --local push.default simple
 git config --local user.name "Your Name"
 git config --local user.email your@email
+git config --local core.editor nano
 ~~~
 
 ## Creating  a new branch
