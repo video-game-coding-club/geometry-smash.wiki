@@ -9,3 +9,41 @@ Once you create and check out a new branch you can push it to GitHub by running:
 ~~~
 git push --set-upstream origin feature_x
 ~~~
+
+## Configuring git
+
+Please configure `git` by running
+
+~~~
+git config --local pull.ff only
+git config --local pull.rebase preserve
+git config --local push.default simple
+git config --local user.name "Your Name"
+git config --local user.email your@email
+~~~
+
+## Creating  a new branch
+
+In order to got code changes back to GitHub we will work through "pull requests" [[1]](https://help.github.com/articles/about-pull-requests/). Before you start changing code you need to create a new branch:
+
+~~~
+git branch feature_x origin/master
+~~~
+
+Please choose a unique name for the branch. So instead of calling it `feature_x` you could call it `issue_22` (if there is also an issue #22 for it) or `experiment-nick`.
+
+Now checkout that new branch:
+
+~~~
+git checkout feature_x
+~~~
+
+and start working :smile:!
+
+## Updating your repository
+
+In order to update your repository from GitHub, run the following command:
+
+~~~
+git remote update --prune
+~~~
