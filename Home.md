@@ -25,7 +25,7 @@ git config --local core.editor nano
 
 ## Creating  a new branch
 
-In order to got code changes back to GitHub we will work through "pull requests" [[1]](https://help.github.com/articles/about-pull-requests/). Before you start changing code you need to create a new branch:
+In order to got code changes back to GitHub we will work through [pull requests](https://help.github.com/articles/about-pull-requests/). Before you start changing code you need to create a new branch:
 
 ~~~
 git branch --set-upstream-to origin feature_x origin/master
