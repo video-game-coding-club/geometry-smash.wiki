@@ -41,6 +41,16 @@ git checkout feature_x
 
 and start working :smile:!
 
+## Committing changes
+
+When you are happy with your changes (e.g. in `main.js`) you can commit those changes to your branch with
+
+~~~
+git commit main.js
+~~~
+
+This will open an editor. Describe what you have changed so that the others understand your changes. After committing the changes you need to push them to GitHub.
+
 ## Pushing a branch to GitHub
 
 Once you create and check out a new branch you can push it to GitHub by running:
@@ -48,6 +58,14 @@ Once you create and check out a new branch you can push it to GitHub by running:
 ~~~
 git push --set-upstream origin feature_x
 ~~~
+
+After this step you will only have to run
+
+~~~
+git push
+~~~
+
+To push additional commits.
 
 ## Updating your repository
 
