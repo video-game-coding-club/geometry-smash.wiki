@@ -37,7 +37,7 @@ Now checkout that new branch:
 git checkout feature_x
 ~~~
 
-and start working :smile:!
+and start working!
 
 ## Committing changes
 
