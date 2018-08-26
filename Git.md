@@ -1,6 +1,4 @@
-# Git
-
-## Configuring git
+# Configuring git
 
 Please configure `git` by running
 
