@@ -1,6 +1,4 @@
-# Workflow (using pull requests)
-
-## Creating  a new branch
+# Creating  a new branch
 
 In order to got code changes back to GitHub we will work through [pull
 requests](https://help.github.com/articles/about-pull-requests/). Before
@@ -22,7 +20,7 @@ git checkout feature_x
 
 and start working!
 
-## Committing changes
+# Committing changes
 
 When you are happy with your changes (e.g. in `main.js`) you can
 commit those changes to your branch with
@@ -35,7 +33,7 @@ This will open an editor. Describe what you have changed so that the
 others understand your changes. After committing the changes you need
 to push them to GitHub.
 
-## Pushing a branch to GitHub
+# Pushing a branch to GitHub
 
 Once you create and check out a new branch you can push it to GitHub
 by running:
