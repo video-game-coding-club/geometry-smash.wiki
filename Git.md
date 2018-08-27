@@ -11,7 +11,7 @@ git config --local user.email your@email
 git config --local core.editor nano
 ~~~
 
-## Updating your repository
+# Updating your repository
 
 In order to update your repository from GitHub, run the following
 command:
@@ -19,4 +19,12 @@ command:
 ~~~
 git remote update --prune
 git rebase origin/master master
+~~~
+
+# Looking at the commit history (log)
+
+The whole commit history can be nicely visualized with
+
+~~~
+git log --graph --decorate --all
 ~~~
